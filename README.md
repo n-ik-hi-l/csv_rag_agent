@@ -1,4 +1,4 @@
-# Pharma Sales RAG Pipeline
+
 
 A RAG pipeline for querying pharmaceutical sales data using natural language.
 
